@@ -4,7 +4,7 @@
 #
 class eraagent::install {
 
-  if ! $::eraagent_path {
+  if ! $facts['eraagent_path'] {
 
     file { '/tmp/esmcagentinstall.sh':
       ensure  => present,
