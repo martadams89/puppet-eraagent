@@ -10,5 +10,6 @@ group :development do
   gem 'rspec-puppet-facts', require: false
 end
 
+gem 'syslog', require: false
 gem 'puppet', ENV['PUPPET_GEM_VERSION'] || '~> 8.0', require: false
 gem 'facter', ENV['FACTER_GEM_VERSION'], require: false if ENV['FACTER_GEM_VERSION']
